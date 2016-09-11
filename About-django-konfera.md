@@ -19,6 +19,8 @@ Work to be done in near future
  
 ## DB Schema
 
+schema for version 0.1 with support in DB for functionality build in later versions.
+
 ![DB schema v0.1](https://github.com/pyconsk/django-konfera/blob/master/doc/db_schema_v0.1.png?raw=true)
 
 ## Disclaimer
