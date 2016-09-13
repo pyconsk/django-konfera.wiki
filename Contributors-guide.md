@@ -1,16 +1,16 @@
 We are happy with any volunteers involvement in django-konfera app. If you would like to help us, there are multiple ways to do so. Depending on your skills and type of work you would like to do (doesn’t have to be development), we encourage you to start with any of the following:
 
-### Write a blog, get involved in social media or make a talk
+### Write a blog, get involved on social media or make a talk
 
-You can help out by spreading the word about django-konfera, or join mailing list: [django-konfera@pycon.sk](mailto:django-konfera@pycon.sk) and help others or share your ideas and experiences with people in community.
+You can help out by spreading the word about django-konfera, or joining mailing list: [django-konfera@pycon.sk](mailto:django-konfera@pycon.sk) to help others or share your ideas and experiences with people in community.
 
 ### Update documentation
 
 [Github wiki](https://github.com/pyconsk/django-konfera/wiki) is used to guide users and developers the right way. If you don't know how to do something, we probably missed it in our wiki. Documentation is a never ending process so we welcome any improvement suggestions, feel free to create issues in our bug tracker.
 
-If you feel that our documentation needs an upgrade or we miss something to document properly, feel free to update it, or just give us a shout at our mailing list: [django-konfera@pycon.sk](mailto:django-konfera@pycon.sk).
+If you feel that our documentation needs to be modified or we missed something, feel free to submit PR, or get in touch with us at our mailing list: [django-konfera@pycon.sk](mailto:django-konfera@pycon.sk).
 
-### Suggest an improvement, or report bug
+### Suggest an improvement or report bug
 
 All issues are handled by [Github issue tracker](https://github.com/pyconsk/django-konfera/issues), if you've found a bug please create an issue for it. For security related issues please send GPG encrypted email to richard.kellner@pycon.sk. [Public GPG key](http://richard.kellnerovci.sk/public-pgp-key.html)
 
@@ -22,7 +22,7 @@ All development is done on [Github](https://github.com/pyconsk/django-konfera), 
 
 ### Write a test
 
-We realize that there is never too much testing, so you can help us to improove by creating any form of automated testing.
+We realize that there is never too much testing, so you can help us by creating any form of automated testing.
 
 ### Getting help
 
