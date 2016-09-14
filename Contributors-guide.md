@@ -18,7 +18,7 @@ If there is something you are missing, and wish to be implemented in django-konf
 
 ### Update django-konfera
 
-All development is done on [Github](https://github.com/pyconsk/django-konfera), create your [fork](https://github.com/pyconsk/django-konfera/fork) and update code. Once you are happy with your changes create [pull request](https://help.github.com/articles/using-pull-requests) and we will review and merge it as soon as we can. To make our review easier please do all your work in a separate [branch](https://git-scm.com/book/en/v1/Git-Branching), if there is a bug for your change ideally include the bug number in the branch name. We encourage you to write tests for your code (however this is not required).
+All development is done on [Github](https://github.com/pyconsk/django-konfera). If you decide to work on existing issue, please mention in the issue that you are working on it so other people do not work on the same issue. Create your [fork](https://github.com/pyconsk/django-konfera/fork) and update code. Once you are happy with your changes create [pull request](https://help.github.com/articles/using-pull-requests) and we will review and merge it as soon as we can. To make our review easier please do all your work in a separate [branch](https://git-scm.com/book/en/v1/Git-Branching), if there is a bug for your change ideally include the bug number in the branch name. We encourage you to write tests for your code (however this is not required).
 
 ### Write a test
 
